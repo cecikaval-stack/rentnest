@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact - RentNest</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <div class="logo-icon">
+                    <img src="logo.svg" alt="RentNest Logo" style="height: 32px; width: auto;">
+                </div>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="about.html" class="nav-link">About</a></li>
+                <li><a href="packages.html" class="nav-link">Packages</a></li>
+                <li><a href="contact.html" class="nav-link active">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <section class="page-header contact-hero">
+            <div class="container">
+                <div class="hero-content">
+                    <h1>Get in Touch</h1>
+                    <p>Ready to transform your property management? Let's discuss how RentNest can help you.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="contact-content">
+            <div class="container">
+                <div class="contact-grid">
+                    <div class="contact-form-section">
+                        <div class="form-header">
+                            <h2>Book a Demo or Contact Us</h2>
+                            <p>Fill out the form below and we'll get back to you within 24 hours to schedule your personalised demo.</p>
+                            <div class="form-progress">
+                                <div class="progress-bar">
+                                    <div class="progress-fill" id="progressFill"></div>
+                                </div>
+                                <span class="progress-text" id="progressText">0% Complete</span>
+                            </div>
+                        </div>
+                        
+                        <form class="contact-form" id="contactForm">
+                            <div class="form-group">
+                                <label for="firstName">First Name *</label>
+                                <input type="text" id="firstName" name="firstName" required>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="lastName">Last Name *</label>
+                                <input type="text" id="lastName" name="lastName" required>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="email">Email Address *</label>
+                                <input type="email" id="email" name="email" required>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="phone">Phone Number *</label>
+                                <input type="tel" id="phone" name="phone" required>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="company">Company Name</label>
+                                <input type="text" id="company" name="company">
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="properties">Number of Properties</label>
+                                <select id="properties" name="properties">
+                                    <option value="">Select range</option>
+                                    <option value="1-5">1-25 properties</option>
+                                    <option value="6-25">25-50 properties</option>
+                                    <option value="26-50">50-100 properties</option>
+                                    <option value="50+">100+ properties</option>
+                                </select>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="interest">What are you most interested in?</label>
+                                <select id="interest" name="interest">
+                                    <option value="">Select option</option>
+                                    <option value="demo">Schedule a demo</option>
+                                    <option value="pricing">Learn about pricing</option>
+                                    <option value="features">Explore features</option>
+                                    <option value="integration">Integration support</option>
+                                    <option value="other">Other</option>
+                                </select>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="message">Message</label>
+                                <textarea id="message" name="message" rows="4" placeholder="Tell us about your property management needs..."></textarea>
+                            </div>
+                            
+                            <div class="form-group checkbox-group">
+                                <label class="checkbox-label">
+                                    <input type="checkbox" id="newsletter" name="newsletter">
+                                    <span class="checkmark"></span>
+                                    I'd like to receive updates about RentNest features and news
+                                </label>
+                            </div>
+                            
+                            <button type="submit" class="btn btn-primary btn-large">
+                                <span class="btn-text">Send Message</span>
+                                <span class="btn-loading" style="display: none;">
+                                    <i class="fas fa-spinner fa-spin"></i> Sending...
+                                </span>
+                            </button>
+                        </form>
+                        
+                        <div class="form-success" id="formSuccess" style="display: none;">
+                            <div class="success-icon">
+                                <i class="fas fa-check-circle"></i>
+                            </div>
+                            <h3>Message Sent Successfully!</h3>
+                            <p>Thank you for contacting us. We'll get back to you within 24 hours.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-info-section">
+                        <div class="contact-info-header">
+                            <h2>Contact Information</h2>
+                            <div class="business-status">
+                                <div class="status-indicator">
+                                    <div class="status-dot" id="statusDot"></div>
+                                    <span id="statusText">Open Now</span>
+                                </div>
+                                <p class="status-hours">Mon-Fri 9AM-6PM GMT</p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-methods">
+                            <div class="contact-method">
+                                <div class="contact-icon">
+                                    <i class="fas fa-envelope"></i>
+                                </div>
+                                <div class="contact-details">
+                                    <h3>Email Us</h3>
+                                    <p><a href="mailto:info@rent-nest.com">info@rent-nest.com</a></p>
+                                </div>
+                            </div>
+                            
+                            <div class="contact-method">
+                                <div class="contact-icon">
+                                    <i class="fas fa-phone"></i>
+                                </div>
+                                <div class="contact-details">
+                                    <h3>Call Us</h3>
+                                    <p><a href="tel:+442079460958">+44 (0) 20 7946 0958</a></p>
+                                    <p>Mon-Fri 9AM-6PM GMT</p>
+                                </div>
+                            </div>
+                            
+                            <div class="contact-method">
+                                <div class="contact-icon">
+                                    <i class="fas fa-calendar-alt"></i>
+                                </div>
+                                <div class="contact-details">
+                                    <h3>Schedule Demo</h3>
+                                    <p>Book a personalised demo</p>
+                                    <p>30-minute session</p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="demo-info">
+                            <h3>What to Expect from Your Demo</h3>
+                            <ul>
+                                <li><i class="fas fa-check"></i> Personalised walkthrough of our platform</li>
+                                <li><i class="fas fa-check"></i> AI insights tailored to your portfolio</li>
+                                <li><i class="fas fa-check"></i> Q&A session with our experts</li>
+                                <li><i class="fas fa-check"></i> Custom pricing based on your needs</li>
+                                <li><i class="fas fa-check"></i> 30-minute session with no pressure</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="faq-section">
+            <div class="container">
+                <h2>Frequently Asked Questions</h2>
+                <div class="faq-grid">
+                    <div class="faq-item">
+                        <h3>How quickly can I get started?</h3>
+                        <p>You can start your 60-day free trial immediately after signing up. We will add all the necessary data to the system for you. Most users are up and running within 1 week of registration.</p>
+                    </div>
+                    <div class="faq-item">
+                        <h3>Is my data secure?</h3>
+                        <p>Yes, completely secure! We use bank-level encryption and comply with all major data protection regulations including GDPR and CCPA.</p>
+                    </div>
+                    <div class="faq-item">
+                        <h3>What if I need to cancel?</h3>
+                        <p>You can cancel at any time with no penalties. We'll help you export your data and ensure a smooth transition.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <div class="logo-icon">
+                            <img src="logo.svg" alt="RentNest Logo" style="height: 24px; width: auto;">
+                        </div>
+                    </div>
+                    <p>AI-powered property management for modern landlords.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="packages.html">Packages</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact Info</h4>
+                    <p><i class="fas fa-envelope"></i> hello@rentnest.com</p>
+                    <p><i class="fas fa-phone"></i> +44 (0) 20 7946 0958</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 RentNest. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
